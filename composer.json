@@ -1,0 +1,18 @@
+{
+    "name": "piyushrauniyar/week8",
+    "autoload": {
+        "psr-4": {
+            "Piyushrauniyar\\Week8\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "RAUNified",
+            "email": "piyushrauniyar16@gmail.com"
+        }
+    ],
+    "require": {
+        "illuminate/view": "^12.44",
+        "illuminate/filesystem": "^12.44"
+    }
+}
